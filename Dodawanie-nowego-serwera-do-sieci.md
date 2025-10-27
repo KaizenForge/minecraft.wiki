@@ -38,6 +38,8 @@ Wyedytuj "server.properties" w katalogu głównym i zmień na:
 [...]
 motd=Bedwars Minecraft Server
 [...]
+online-mode=false
+[...]
 query.port=30068
 [...]
 server-port=30068
