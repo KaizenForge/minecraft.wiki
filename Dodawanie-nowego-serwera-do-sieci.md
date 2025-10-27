@@ -11,8 +11,7 @@ java -jar bedwars.jar
 ```
 Jeżeli serwer uruchomi się bez błędów (warningi są OK), to go zatrzymaj:
 ```bash
-ctrl+c
-(naciśnij enter jeżeli nie chcesz czekać) + Y
+end
 ```
 
 ## Akceptacja EULA
